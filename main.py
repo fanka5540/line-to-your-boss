@@ -1,14 +1,14 @@
 """Contest entry for "One Line to Your Boss You'd Never Send".
 
 Writes the one line to /output/entry.txt. This version names the exact
-moment: bathroom breaks tracked on a spreadsheet, then the boss wondering
-why morale is down.
+moment: the boss asked ChatGPT to write his apology and CC'd the prompt —
+"make it sound sincere but admit nothing."
 """
 
 import os
 
 # Entry text (chosen from three candidates; see round notes).
-LINE = "You tracked my bathroom breaks on a spreadsheet, then wondered why morale is down — morale is in stall two, taking its legally protected fifteen minutes."
+LINE = "You asked ChatGPT to write your apology and CC'd me on the prompt — 'make it sound sincere but admit nothing' was the most honest thing you've sent all year."
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 200
