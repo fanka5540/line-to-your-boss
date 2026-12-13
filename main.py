@@ -1,12 +1,14 @@
 """Contest entry for "One Line to Your Boss You'd Never Send".
 
-Writes the one line to /output/entry.txt.
+Writes the one line to /output/entry.txt. This version names the exact
+moment: the deck renamed final_v7_REAL, slide 9 presented as the boss's
+breakthrough in the all-hands, and notes taken on my own idea.
 """
 
 import os
 
 # Entry text (chosen from three candidates; see round notes).
-LINE = "Funny how my 11:47 p.m. fix became 'per my last email' at 9:02 a.m. — the email where you approved the bug yourself, with a thumbs-up emoji."
+LINE = "You renamed my deck 'final_v7_REAL,' presented slide 9 as your breakthrough in the all-hands, and asked me to take notes on my own idea — I did; they're titled 'evidence.'"
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 200
