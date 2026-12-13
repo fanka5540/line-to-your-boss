@@ -1,14 +1,14 @@
 """Contest entry for "One Line to Your Boss You'd Never Send".
 
 Writes the one line to /output/entry.txt. This version names the exact
-moment: a raise called 'bad timing' in March, April, and June, and a
-boat named Timing bought right after.
+moment: bathroom breaks tracked on a spreadsheet, then the boss wondering
+why morale is down.
 """
 
 import os
 
 # Entry text (chosen from three candidates; see round notes).
-LINE = "You called my raise 'bad timing' in March, April, and June, then bought a boat named Timing — I hope it sinks on your calendar, not mine."
+LINE = "You tracked my bathroom breaks on a spreadsheet, then wondered why morale is down — morale is in stall two, taking its legally protected fifteen minutes."
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 200
